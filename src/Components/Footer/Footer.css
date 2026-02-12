@@ -1,0 +1,123 @@
+.footer {
+    background-color: #F0F0F0;
+    padding: 140px 0 50px; /* Login qismi (Newsletter) ustiga chiqishi uchun tepadan ko'proq padding */
+    position: relative;
+}
+
+.footer__top {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 50px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.footer__brand {
+    max-width: 250px;
+}
+
+.footer__logo {
+    font-family: 'Integral CF', sans-serif;
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.footer__desc {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+.footer__socials {
+    display: flex;
+    gap: 12px;
+}
+
+.social-link {
+    width: 28px;
+    height: 28px;
+    background: #fff;
+    border: 1px solid rgba(0,0,0,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.social-link.active, .social-link:hover {
+    background: #000;
+    color: #fff;
+}
+
+/* Linklar ustunlari */
+.footer__links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 80px;
+}
+
+.footer__col h4 {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.footer__col a {
+    display: block;
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 16px;
+    margin-bottom: 15px;
+    transition: 0.2s;
+}
+
+.footer__col a:hover {
+    color: #000;
+    transform: translateX(5px);
+}
+
+/* Footer Bottom */
+.footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 25px;
+}
+
+.footer__copy {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.footer__payments {
+    display: flex;
+    gap: 12px;
+}
+
+.pay-card {
+    background: #fff;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 800;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .footer__top { flex-direction: column; gap: 50px; }
+    .footer__links { gap: 30px; grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .footer__links { grid-template-columns: 1fr; }
+    .footer__bottom { flex-direction: column; gap: 20px; text-align: center; }
+}
